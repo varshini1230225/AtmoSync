@@ -1,0 +1,15 @@
+name: 'atmosync'
+version: '1.0.0'
+config-version: 2
+profile: 'atmosync'
+model-paths: ['models']
+test-paths: ['tests']
+clean-targets: ['target', 'dbt_packages']
+models:
+  atmosync:
+    staging:
+      +schema: STAGING
+      +materialized: view
+    analytics:
+      +schema: ANALYTICS
+      +materialized: table

@@ -1,0 +1,4 @@
+container_id,origin,destination,distance_km,eta_hours
+CONT-1001,Hyderabad,Nagpur,500,10
+CONT-1002,Hyderabad,Bengaluru,570,12
+CONT-1003,Hyderabad,Chennai,630,14
